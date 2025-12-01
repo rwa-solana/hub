@@ -1,0 +1,3 @@
+[submodule "hub-credential-protocol"]
+	path = hub-credential-protocol
+	url = https://github.com/rwa-solana/hub-did-kyc.git
